@@ -1,0 +1,551 @@
+CustomerID,Name,Country,SignupDate,Segment
+2867825,Johnson LLC,United Kingdom,2025-12-07,Small Business
+1419610,Taylor Inc,Germany,2024-09-09,Unknown
+5614226,"Mcclain, Miller and Henderson",Canada,2025-10-08,Mid Market
+5108603,Robinson PLC,Canada,2024-03-26,Small Business
+4744854,Hoffman Ltd,Germany,2025-06-13,Small Business
+3341057,"Gardner, Robinson and Lawrence",United Kingdom,2025-07-20,Small Business
+2719583,Blake and Sons,United States,2025-11-21,Small Business
+2458591,Peterson-Moore,United States,2025-08-27,Enterprise
+8078673,Garcia-James,Australia,2025-10-17,Mid Market
+1533224,Munoz-Roman,Canada,2024-06-12,Mid Market
+1499914,Herrera-Dudley,Australia,2025-09-20,Small Business
+2571945,Arnold Ltd,United States,2024-12-22,Unknown
+4668136,Ray-Bush,United States,2025-06-26,Mid Market
+4903402,"Perez, Roberts and Miller",United States,2024-04-07,Small Business
+9478454,James Group,United States,2024-08-30,Small Business
+1445199,Martin-Kelly,Canada,2025-09-07,Small Business
+4335942,Miles-Sutton,United States,2025-05-08,Small Business
+8038374,"Reid, Ferguson and Sanchez",United Kingdom,2024-04-27,Small Business
+4698379,Nelson-Schaefer,Germany,2025-02-25,Small Business
+8536477,"Robinson, Nguyen and Tate",United States,2025-08-19,Small Business
+5667265,Underwood LLC,United Kingdom,2024-04-15,Mid Market
+1109031,Jones-Gentry,Germany,2025-01-08,Small Business
+3678638,"Edwards, Rios and Foster",United States,2025-05-17,Small Business
+8090293,"Ellis, Baker and Wright",Canada,2026-11-02,Small Business
+6708456,"Baker, Richards and Hurst",Germany,2025-05-13,Small Business
+5661907,Robinson-Bright,Germany,2025-07-01,Mid Market
+3608513,Davis-Williams,United States,2025-02-04,Small Business
+4612365,Burton Ltd,Germany,2024-05-27,Small Business
+6647119,"Brown, James and Ferrell",United Kingdom,2025-01-24,Small Business
+2714803,Maddox-Valencia,United States,2025-04-17,Small Business
+2556017,"Le, Maldonado and Herrera",United Kingdom,2024-11-03,Mid Market
+7374122,"Peterson, Carter and Moore",Unknown,2024-09-26,Small Business
+2622631,"Liu, Baker and Mason",United Kingdom,2024-05-03,Small Business
+7022674,"Gaines, Harrell and Evans",United States,2024-07-19,Enterprise
+6770619,"Lynch, Hernandez and Farmer",Canada,2025-12-07,Unknown
+5437923,"Sellers, George and Burns",United States,2025-04-25,Mid Market
+1728977,Koch-Decker,United States,2024-05-28,Small Business
+8707870,Brown PLC,United States,2024-10-27,Small Business
+9996414,Dennis Inc,United States,2024-03-05,Mid Market
+3094235,"Cannon, Anderson and Alvarez",United States,2025-10-14,Small Business
+7350753,Baker PLC,United States,2025-04-05,Small Business
+2322047,Hickman Ltd,Canada,2025-01-25,Small Business
+5918715,Marquez Group,United States,2025-08-20,Small Business
+7067228,"Brooks, Lam and Hayes",United States,2025-06-08,Enterprise
+4226067,Brown Inc,Germany,2024-11-09,Small Business
+2166941,"Hall, Robinson and Jones",United Kingdom,2025-02-06,Mid Market
+1768805,Perez Inc,Australia,2025-06-07,Small Business
+4823498,Jones-Young,United States,2025-12-30,Small Business
+5855124,Lewis-Anderson,United States,2025-04-08,Small Business
+2338687,"Johnston, Sanchez and Kennedy",United States,2026-02-27,Small Business
+4905582,Davis Ltd,United States,2025-01-13,Unknown
+2694522,Henderson-Owens,United States,2025-01-31,Mid Market
+7377459,Nunez Ltd,United States,2025-09-20,Enterprise
+5663623,Powell LLC,United States,2024-05-18,Enterprise
+8606962,Wright and Sons,United States,2025-11-14,Small Business
+7120868,Taylor-White,United Kingdom,2025-04-23,Enterprise
+3728882,Baxter Inc,United States,2025-02-25,Small Business
+7210606,"Garcia, Pearson and Fernandez",United States,2025-02-10,Small Business
+6960453,House and Sons,United Kingdom,2024-03-14,Small Business
+4514944,Tucker-Lewis,Australia,2024-10-07,Small Business
+5479144,Martin Inc,United States,2025-08-01,Small Business
+2197935,House-Glover,Germany,2024-12-31,Small Business
+3871230,Horton-Cross,Canada,2024-10-10,Mid Market
+9961380,"Stanley, Tucker and Lee",United States,2025-11-01,Small Business
+5107245,Riley PLC,Germany,2024-08-19,Small Business
+3741438,"Edwards, Williams and Woods",Germany,2024-04-19,Small Business
+8755439,"Moore, Yu and Miller",United States,2026-02-15,Small Business
+7366205,Larson Ltd,United States,2024-07-25,Mid Market
+5528972,Powell PLC,Germany,2026-01-01,Small Business
+4684531,"Wheeler, Harvey and Barnes",Australia,2024-09-10,Unknown
+6440561,"Mills, Donovan and Harris",United States,2025-05-30,Mid Market
+1938483,Allen-Foster,United States,2025-10-09,Small Business
+4842788,"Evans, Stewart and Walton",United States,2025-08-06,Small Business
+1538552,Ellis PLC,United Kingdom,2024-04-28,Mid Market
+6292423,Medina PLC,Canada,2024-05-19,Mid Market
+7730428,Mahoney Inc,United States,2024-09-24,Mid Market
+5491946,Wood and Sons,United Kingdom,2026-01-14,Mid Market
+2110460,"Warner, Carr and Archer",Australia,2025-02-06,Small Business
+4539704,"Smith, Montoya and Evans",United States,2025-07-23,Small Business
+6279418,Mcmillan and Sons,United States,2025-07-31,Small Business
+4567281,Preston Ltd,Australia,2024-09-24,Enterprise
+9375710,Nelson PLC,Germany,2025-05-06,Mid Market
+7637601,"Cooper, Watts and Farrell",United Kingdom,2024-08-13,Small Business
+8698256,King-Odonnell,United Kingdom,2025-03-30,Small Business
+3396987,Walters LLC,United States,2024-11-04,Small Business
+5443951,Cook and Sons,United Kingdom,2024-04-06,Small Business
+3342608,Martin-Ramos,United Kingdom,2025-07-10,Mid Market
+5137722,Hoffman-Rodriguez,United States,2025-02-09,Mid Market
+5408072,"Mckee, Gardner and Davenport",United States,2026-01-17,Enterprise
+8187926,"Hernandez, Anderson and Parker",United States,2025-05-29,Small Business
+7700828,Nolan and Sons,United States,2026-01-30,Small Business
+7073292,Estrada LLC,United States,2025-08-14,Mid Market
+4679591,"Henson, Russell and Oliver",United States,2025-10-29,Mid Market
+3320821,Hancock and Sons,United States,2024-01-07,Small Business
+9548432,Johnson-Doyle,United States,2026-01-16,Mid Market
+9279821,Pham-Shields,Germany,2024-11-16,Small Business
+2525206,Adams Ltd,Canada,2025-11-22,Small Business
+1790481,Brennan-Garrison,Australia,2024-05-25,Small Business
+2839607,Velasquez Group,Germany,2024-08-22,Small Business
+3564251,Hoover-Savage,United Kingdom,2024-11-29,Small Business
+3684052,Keller Group,United States,2024-08-23,Small Business
+8082668,Lin-Rasmussen,United Kingdom,2024-12-11,Mid Market
+2065818,May-Ross,Canada,2024-10-05,Small Business
+7455324,"Rivera, Johnson and Wiley",Australia,2025-12-18,Small Business
+7402509,Carpenter LLC,United Kingdom,2024-09-21,Enterprise
+8852574,Carlson LLC,United States,2024-04-01,Small Business
+9877065,Graham-Joyce,United States,2025-09-19,Small Business
+5218028,Lam-Lee,United States,2024-05-31,Mid Market
+1192619,"Graham, Meyer and Drake",Canada,2024-06-04,Small Business
+2921859,"Bentley, Mclaughlin and Gonzalez",Canada,2025-08-18,Small Business
+5476583,Rush LLC,United States,2025-01-31,Small Business
+6707197,Alvarado-Martinez,Unknown,2025-06-30,Small Business
+2871534,Hunter-Estrada,Canada,2026-01-31,Enterprise
+5924115,Terry-Spencer,United States,2024-11-11,Mid Market
+8294150,Ortega-Gray,United States,2024-07-30,Mid Market
+3653446,Gilbert LLC,United States,2025-05-10,Enterprise
+8612220,"Bass, Torres and Clark",United States,2025-12-01,Mid Market
+1054447,"Lawson, Morris and Ramos",United States,2025-03-11,Small Business
+5418934,Dixon Ltd,United States,2025-08-09,Enterprise
+9398441,"Miller, Robertson and Schultz",United States,2024-07-12,Small Business
+3997281,Cardenas and Sons,United States,2024-11-18,Mid Market
+9517485,Walker-Gonzalez,Germany,2025-07-08,Enterprise
+2785277,Sanchez Group,United States,2024-03-21,Small Business
+6007072,Gibson Ltd,United Kingdom,2025-06-20,Small Business
+9517169,Higgins Group,United Kingdom,2025-05-24,Small Business
+4337174,Sanchez-Douglas,Unknown,2025-03-21,Small Business
+3564217,Osborne and Sons,United States,2024-03-07,Mid Market
+7273233,"Holmes, Williams and Wright",United States,2024-07-17,Enterprise
+3710343,Bryant Group,Unknown,2025-12-21,Small Business
+9897858,"Travis, Larson and Dodson",Germany,2025-03-08,Small Business
+1009594,Salazar-Ball,Germany,2026-01-24,Small Business
+6438436,Rivas-Kelley,United States,2025-03-30,Small Business
+9197443,Manning Group,United States,2026-01-28,Small Business
+1326765,Walton-Larsen,Australia,2025-02-15,Small Business
+2876828,"Washington, Allen and Gonzales",Germany,2024-04-10,Enterprise
+7089806,Young-Rogers,Canada,2025-09-08,Small Business
+6159230,"Miller, Hernandez and Reyes",Canada,2026-01-25,Small Business
+5017343,"Lewis, Perry and Rivera",United States,2024-06-29,Mid Market
+1971823,Brown-Wall,Australia,2025-02-27,Small Business
+5041154,"Shah, Smith and Gilmore",United States,2024-12-30,Unknown
+2321324,Woods-Bender,United States,2025-05-24,Unknown
+2437026,Castaneda-Ashley,United Kingdom,2024-10-20,Small Business
+9153566,"Adkins, Payne and Morrison",United Kingdom,2025-01-22,Small Business
+2161193,Robinson-Graham,United States,2024-08-21,Small Business
+9937326,Rogers-Shelton,United States,2024-03-25,Small Business
+3109911,"Martin, Mcdonald and Anderson",Canada,2025-11-01,Small Business
+3154051,"Johnson, Long and Elliott",United States,2025-06-29,Mid Market
+8973915,Day and Sons,Canada,2024-03-24,Small Business
+3770370,White-Green,United States,2026-05-01,Small Business
+5446912,Gibson LLC,United Kingdom,2024-11-12,Small Business
+9852897,Ramirez-Bean,United Kingdom,2025-10-15,Enterprise
+8099076,Conley-Ruiz,United States,2025-01-24,Small Business
+4553384,"Williams, Crane and Walker",United States,2025-10-05,Small Business
+4374754,"Williams, Johnson and Wright",United States,2024-04-25,Small Business
+6229731,Howell and Sons,United States,2025-12-14,Unknown
+7693979,Caldwell-Elliott,Unknown,2024-09-06,Small Business
+7264956,Lyons-Wang,United States,2024-08-19,Mid Market
+8350099,"Lawson, Adkins and Wilson",Germany,2024-07-11,Mid Market
+9683481,Oconnell Inc,United States,2025-11-29,Small Business
+8574680,Hickman PLC,Australia,2025-05-26,Mid Market
+3030113,Sanders-Espinoza,Australia,2025-11-08,Small Business
+5159166,"Vaughn, Burton and Garcia",Canada,2024-01-05,Mid Market
+4769795,Jefferson-Burke,United Kingdom,2025-10-24,Mid Market
+2074176,"Patton, Reed and Patterson",United Kingdom,2024-05-06,Small Business
+6672134,Hunter LLC,United States,2024-12-15,Small Business
+1352896,Short-Garcia,Germany,2024-12-03,Mid Market
+4860684,"Snow, Stevens and Hernandez",Germany,2024-12-09,Small Business
+4694634,"Boyd, Santos and Gilbert",Unknown,2024-07-17,Small Business
+1120642,"Hampton, Marshall and Petersen",United States,2026-02-15,Small Business
+2191066,Morris-Sanchez,Australia,2025-06-06,Small Business
+1987737,Ramirez Group,Germany,2026-02-26,Mid Market
+4841005,Hudson-Barnett,United States,2024-08-09,Small Business
+2130789,Snyder LLC,United States,2024-11-19,Small Business
+1527021,Lewis-Salinas,Australia,2024-07-22,Small Business
+6543670,Beard-Haynes,Canada,2024-11-22,Mid Market
+2188789,"Smith, Vaughan and Miller",Germany,2024-10-03,Small Business
+9626108,Freeman-Chang,United States,2025-09-13,Mid Market
+4993055,Brewer-Henry,Germany,2025-08-21,Small Business
+5672073,Davis and Sons,United States,2025-08-11,Enterprise
+9143903,"Sanchez, Beck and Wood",United States,2025-01-11,Small Business
+4594297,"Cooper, Barajas and Pierce",United States,2025-06-05,Small Business
+3219824,"Chavez, Parker and Hall",Germany,2024-01-12,Small Business
+8930103,Stewart Ltd,Australia,2025-09-14,Enterprise
+5076817,"Lopez, Robinson and Washington",United Kingdom,2025-04-23,Enterprise
+8935169,"Bray, Warren and Campbell",United States,2025-09-16,Small Business
+7829332,Phillips LLC,Germany,2024-05-20,Mid Market
+4194548,Smith-Ferguson,United States,2024-07-20,Mid Market
+2582524,Mccann PLC,Germany,2024-02-10,Small Business
+2626229,"Raymond, Little and Mullins",United Kingdom,2024-10-15,Small Business
+8231838,Andrews Group,United States,2024-05-21,Small Business
+6944126,Peterson-Sheppard,United Kingdom,2025-09-03,Small Business
+8106470,Wilson-Jones,United States,2024-09-15,Enterprise
+7897151,Ray Ltd,Australia,2025-03-19,Enterprise
+8835373,Hernandez PLC,United Kingdom,2024-04-13,Mid Market
+1908841,Mcknight Inc,United States,2024-10-24,Small Business
+2651177,Obrien-Gibbs,Germany,2025-10-05,Small Business
+2016911,"James, Kerr and Evans",United States,2024-08-25,Mid Market
+7754864,Torres-Oliver,United Kingdom,2025-06-03,Enterprise
+6692553,"Garcia, Farmer and Garrett",Germany,2025-06-19,Enterprise
+2833230,"Miller, Allen and Arnold",Canada,2024-09-24,Mid Market
+5171761,Ortiz Ltd,United States,2024-07-02,Mid Market
+4214348,Carter-Hall,Germany,2025-07-06,Small Business
+4191175,Warner-Gibson,Canada,2025-03-09,Small Business
+9997381,Bradshaw Ltd,United States,2025-08-18,Enterprise
+8526486,"Lara, Gonzalez and Wilson",United States,2025-06-04,Mid Market
+3351868,"Hernandez, Baker and Thomas",Germany,2024-08-24,Small Business
+8077999,Sparks PLC,Canada,2024-04-18,Small Business
+4078418,"Morse, Gonzales and Harrison",United Kingdom,2025-10-05,Mid Market
+5673212,"Powell, Nelson and Fernandez",Germany,2024-10-25,Small Business
+8761611,George Group,Germany,2025-06-02,Small Business
+5191056,Munoz-Johnson,United States,2025-09-24,Small Business
+2264748,"Huff, Johnston and Sampson",United States,2024-08-27,Mid Market
+8434500,"Underwood, Johnston and Hines",United States,2025-10-18,Mid Market
+2642635,Stone-Ramos,Australia,2024-07-17,Small Business
+1848731,Shea Group,United States,2024-05-10,Mid Market
+1247595,Costa-Harrison,Canada,2025-09-07,Small Business
+2564689,Morris-Garcia,Australia,2025-01-14,Small Business
+4965789,Jenkins-Simpson,Germany,2024-07-05,Mid Market
+3790237,Cervantes-Pierce,United States,2025-07-30,Mid Market
+7818496,Edwards LLC,Germany,2025-02-19,Mid Market
+9147706,Hancock-Bryan,United States,2024-01-06,Mid Market
+9075854,"Booth, Murray and Brown",Germany,2024-03-03,Small Business
+4586084,Dean-Jimenez,United States,2025-04-09,Small Business
+7728339,Harris PLC,United States,2025-09-02,Small Business
+1983738,Kim-Wolfe,Germany,2024-12-06,Small Business
+3762152,Dudley PLC,United States,2024-05-06,Small Business
+7358113,Mckinney LLC,United States,2025-11-13,Unknown
+1036161,Tran Inc,Australia,2025-04-05,Small Business
+7550190,Murray Inc,Australia,2024-08-24,Enterprise
+5449368,Jimenez Ltd,Canada,2025-07-19,Mid Market
+8633773,"Thornton, Perry and Olson",Australia,2024-10-15,Mid Market
+5785687,Bryant and Sons,United Kingdom,2025-03-04,Small Business
+8096887,Weeks PLC,United States,2024-12-25,Small Business
+9164991,Shields LLC,United States,2025-10-03,Small Business
+3597059,Morgan-French,United States,2025-10-24,Small Business
+4185957,Campbell LLC,Germany,2024-09-26,Mid Market
+5977931,"Carpenter, Keller and Grimes",Canada,2025-12-13,Small Business
+4652414,"Washington, Cook and Hines",United Kingdom,2025-12-02,Small Business
+1981186,Cantu-Kane,United Kingdom,2024-12-20,Mid Market
+2022698,Armstrong and Sons,Germany,2025-08-26,Small Business
+6261415,Williams-Garner,United States,2025-12-27,Enterprise
+1959074,Hughes-Alvarado,Canada,2025-01-09,Unknown
+1841248,"Pollard, Simpson and Johnson",United Kingdom,2025-11-30,Enterprise
+8999183,"Rivera, Garcia and Kirk",Canada,2025-03-28,Small Business
+9436429,"Lozano, Smith and Thomas",United States,2024-05-19,Small Business
+9910817,"Booker, Jones and Harrington",Germany,2026-08-01,Enterprise
+3641282,Hanson-Sanders,Germany,2024-09-24,Small Business
+1954280,Phelps-Villarreal,Canada,2024-04-05,Unknown
+9519948,Sims-Clay,Australia,2024-12-23,Unknown
+2344047,"Johnson, Jones and Welch",Germany,2025-03-17,Enterprise
+4117625,Bright-Francis,Australia,2026-02-16,Small Business
+2149597,Hodges Ltd,United States,2025-03-02,Small Business
+2140194,Wallace Ltd,Canada,2026-09-01,Enterprise
+4946066,Williams Inc,Canada,2024-10-21,Small Business
+7774229,Brooks-Thomas,United Kingdom,2024-10-16,Small Business
+3011363,Knight-Sparks,Australia,2025-04-19,Small Business
+5130808,Miller Group,Germany,2024-07-13,Enterprise
+1666754,"Allen, Durham and Thomas",Germany,2025-06-27,Mid Market
+2375453,"King, Scott and Smith",United Kingdom,2025-02-24,Small Business
+8033426,Santana-Byrd,United States,2025-11-17,Small Business
+9770838,Alexander LLC,Unknown,2024-03-07,Mid Market
+6307805,Fowler-Coleman,Germany,2025-02-06,Unknown
+5374922,Bruce-Gonzalez,United States,2024-09-13,Small Business
+4426900,Rodriguez-James,Germany,2024-12-26,Small Business
+6271130,"Phillips, Lyons and Johnson",Germany,2024-12-06,Enterprise
+5004485,"Foster, Smith and Grimes",United Kingdom,2025-07-12,Mid Market
+5456272,"Beltran, Lozano and Mcgee",Canada,2025-10-28,Mid Market
+7640184,Parsons-Hall,United States,2025-09-12,Mid Market
+3195773,Robinson-Lee,United States,2025-11-15,Small Business
+6033115,"Campos, Saunders and Becker",United States,2024-09-13,Small Business
+8670955,"Davis, Burton and Williams",Germany,2024-06-17,Mid Market
+6304573,Johnson-Diaz,United States,2025-05-11,Mid Market
+2217071,Browning LLC,United States,2024-06-13,Enterprise
+1156287,Thompson-Anderson,United States,2025-04-10,Enterprise
+8688755,Schmidt-Mcintyre,United Kingdom,2025-04-25,Small Business
+2677407,Scott Group,Germany,2025-12-08,Small Business
+2229110,Francis-Morgan,United States,2025-11-19,Mid Market
+4576135,Mccarty-Taylor,United States,2024-05-31,Mid Market
+9487336,"Ramsey, Whitney and Coffey",Australia,2024-08-25,Mid Market
+5449324,"Diaz, Gibbs and Smith",United Kingdom,2025-11-17,Mid Market
+3222252,Gibson Ltd,United States,2025-04-23,Enterprise
+6855396,"Baker, James and Little",United Kingdom,2025-10-05,Small Business
+2154126,Leonard Group,United States,2024-12-16,Small Business
+5098412,"Henson, Hoffman and Herman",United States,2024-03-22,Small Business
+7199635,"Brown, Colon and Blankenship",United Kingdom,2024-08-21,Small Business
+5781295,"Ortiz, Taylor and Shah",United Kingdom,2024-10-23,Small Business
+3646552,Wilson-Young,Germany,2024-10-25,Small Business
+8351517,Price LLC,United States,2025-04-24,Small Business
+6075395,"Horton, Fernandez and Matthews",Canada,2025-05-08,Small Business
+9874152,Mcclure Ltd,Canada,2025-09-18,Small Business
+1131249,Gilbert-Crosby,United States,2024-05-18,Small Business
+6022741,Vaughn and Sons,Australia,2024-10-06,Small Business
+2737893,Sampson-Foley,United States,2025-10-02,Mid Market
+3253031,"Richardson, Winters and Newman",Unknown,2024-05-19,Small Business
+5437001,Hill-Donaldson,United States,2024-04-19,Small Business
+2936571,Davis-Lewis,United Kingdom,2025-12-21,Small Business
+2795765,"Maddox, Williams and Cook",United States,2025-12-07,Mid Market
+3607983,"Harris, Gallegos and Spencer",Unknown,2024-06-08,Small Business
+5569244,Li and Sons,United Kingdom,2025-06-01,Mid Market
+5727085,Kramer PLC,Canada,2024-11-13,Small Business
+4533779,Garrison-Thomas,United States,2024-05-03,Small Business
+6752576,"King, Thompson and Guerrero",Australia,2024-06-11,Small Business
+4415796,Smith and Sons,United States,2024-03-23,Small Business
+5428914,Smith-Baker,Germany,2025-03-06,Mid Market
+9479356,"Fisher, Wilson and Brown",United States,2024-09-06,Mid Market
+9196204,Palmer-Rodriguez,United States,2025-02-14,Unknown
+5213115,Dougherty Inc,United States,2025-03-29,Small Business
+1852264,"Boyd, Ellis and Maynard",United Kingdom,2025-09-18,Small Business
+2548511,Boone-Simmons,Canada,2024-04-19,Mid Market
+8106422,Joseph-Wallace,United States,2024-05-25,Small Business
+5641923,Morris and Sons,Australia,2026-01-30,Small Business
+1739653,Hill Ltd,United Kingdom,2024-04-23,Small Business
+1059486,"Joseph, James and Harper",United Kingdom,2025-05-31,Small Business
+6596150,Wagner-Jordan,United Kingdom,2024-10-18,Unknown
+3194789,"Wilson, Pena and Rich",United Kingdom,2025-09-11,Mid Market
+5394880,"Glenn, Jordan and Beasley",Canada,2025-05-05,Mid Market
+3710895,Wilcox-Ross,United States,2025-01-18,Small Business
+8412769,Edwards LLC,United States,2025-09-20,Small Business
+8175395,Brooks-Hernandez,Germany,2025-01-08,Small Business
+1162230,Jones-Decker,Germany,2026-02-17,Small Business
+2876932,Davis-Rodgers,United States,2024-05-14,Small Business
+2262382,Hawkins PLC,United States,2025-11-23,Mid Market
+3500715,"Rivera, Martinez and Gomez",Canada,2025-05-13,Mid Market
+1604451,Parrish-Griffith,United Kingdom,2025-08-01,Small Business
+7194416,"Edwards, Garcia and Romero",United States,2024-12-10,Unknown
+3484601,"Olson, Boone and Bell",United States,2024-01-07,Mid Market
+8210624,Wilson-Ramirez,Australia,2025-05-09,Small Business
+3138181,Bruce-Villegas,Australia,2024-08-25,Mid Market
+1701771,"Austin, Day and Johnson",United States,2025-11-28,Small Business
+6171716,"Gallegos, Adams and White",United States,2026-02-22,Small Business
+7117837,Dorsey-Bell,United States,2025-08-30,Small Business
+1669324,Knight Group,Australia,2024-07-21,Mid Market
+7003042,Figueroa Inc,United States,2024-04-26,Small Business
+4524499,"Moreno, Bennett and Chavez",United States,2024-05-13,Small Business
+5186414,Collins-Nguyen,Germany,2024-07-03,Small Business
+2724590,"Miller, Williams and Moore",United States,2025-05-17,Small Business
+6933742,Craig LLC,Australia,2025-06-25,Enterprise
+7817881,"Coleman, Lawson and Perry",United States,2025-02-10,Mid Market
+3592974,"Wilson, Jordan and Campbell",United States,2024-08-17,Small Business
+4971793,"Tucker, Estrada and Williams",United States,2025-11-08,Small Business
+3726327,"Brown, Harris and Dougherty",Australia,2025-04-01,Small Business
+3970445,Duran LLC,Germany,2025-10-20,Small Business
+7917152,Smith Ltd,Germany,2024-11-12,Small Business
+1415846,Anderson PLC,United States,2025-01-31,Small Business
+4009172,Mason Ltd,Australia,2025-08-31,Small Business
+6573147,Jones-Hensley,United States,2025-11-19,Mid Market
+7907400,Smith-Morse,United States,2024-04-04,Mid Market
+5163555,Johnston-Berry,Germany,2026-01-01,Small Business
+5476257,"Butler, Wilson and Smith",United States,2025-09-05,Small Business
+3670896,Solis PLC,United States,2024-10-11,Mid Market
+2813543,"Gillespie, Davis and Richard",United States,2025-02-23,Small Business
+7417985,Chapman-Warren,United States,2024-09-07,Enterprise
+1649691,Reese-Walker,United States,2025-04-01,Mid Market
+8896868,Jones Ltd,Canada,2025-10-29,Small Business
+4731818,"Hicks, Bullock and Bailey",United Kingdom,2024-05-30,Small Business
+4348276,"Briggs, Young and Thomas",Germany,2025-09-18,Mid Market
+8722606,Morrison Ltd,Germany,2024-03-08,Small Business
+6866294,Bean Ltd,United States,2024-04-30,Small Business
+6120253,Webster-Wolf,United States,2025-03-21,Enterprise
+4818418,"Glass, Cunningham and Reid",United States,2025-02-14,Small Business
+4740036,Lin-Burton,Canada,2025-01-07,Small Business
+1397023,Jones-Ramos,United States,2024-06-28,Mid Market
+4240180,Vargas-Bell,Canada,2024-10-24,Small Business
+7685149,Murray-Johnson,United Kingdom,2024-04-29,Small Business
+6507321,Jones-Lin,Canada,2024-12-14,Enterprise
+5674183,Gilbert PLC,United Kingdom,2025-12-27,Small Business
+2164686,Carpenter-Best,United States,2024-12-26,Unknown
+5682940,Cole PLC,Germany,2025-09-27,Enterprise
+6891254,Morris Group,Australia,2025-07-22,Small Business
+9546409,Rosario Group,United States,2025-03-27,Small Business
+7705490,Haas-Miller,Germany,2024-05-22,Small Business
+9996207,Williams Ltd,United Kingdom,2025-07-17,Small Business
+6555772,Warren-Bishop,Germany,2025-06-02,Small Business
+1463060,Hardin-Hughes,Germany,2024-10-12,Mid Market
+2935113,Shelton-Williams,United Kingdom,2025-10-25,Small Business
+5382463,"Cook, Rivera and Grant",United States,2025-06-07,Small Business
+3995870,King-York,United States,2024-12-28,Mid Market
+5453786,"Marks, Cook and Aguilar",United Kingdom,2026-02-04,Small Business
+1641849,Collins-Douglas,Canada,2024-06-20,Mid Market
+2818692,Anderson-Fletcher,United States,2025-07-30,Small Business
+8290770,Hansen-Schneider,United States,2024-05-07,Small Business
+6799667,Santiago Ltd,Germany,2024-11-13,Mid Market
+6262632,"Davis, Santiago and Romero",Unknown,2025-08-17,Mid Market
+8321474,Parker-Bean,United Kingdom,2024-03-17,Enterprise
+9580255,Lee-Cooke,United States,2024-11-23,Mid Market
+2940214,Phillips Inc,United States,2024-01-07,Mid Market
+7462506,"Conley, Stephenson and Johnson",United States,2025-01-04,Small Business
+4188992,"Anderson, Bennett and Martin",Germany,2024-11-19,Small Business
+5273534,"Wise, Lamb and Martin",United States,2025-12-08,Mid Market
+1744682,Jenkins Ltd,Canada,2025-05-02,Mid Market
+8315831,Montes PLC,United States,2025-12-09,Unknown
+1028374,"Bowers, Young and Allen",Canada,2024-10-10,Small Business
+9722815,Mckee-Lee,Australia,2025-11-21,Small Business
+4305700,"Joyce, Murray and Campbell",Germany,2025-11-08,Mid Market
+7110622,"Rose, Burch and Montoya",United States,2024-12-24,Small Business
+8235969,"Taylor, Wright and Davidson",United States,2025-11-15,Enterprise
+2173965,Spencer-Garcia,United States,2026-01-10,Enterprise
+6539837,"Rosales, Mitchell and Hines",Germany,2025-12-20,Small Business
+6266630,Whitehead-Hernandez,Germany,2024-09-30,Mid Market
+3090865,Potts and Sons,Canada,2025-05-02,Mid Market
+6038571,Wilkerson-Arias,Canada,2025-11-27,Small Business
+9508103,Sanders LLC,Australia,2025-01-19,Enterprise
+6188935,Vang-Brooks,United States,2024-09-02,Small Business
+7851696,Galvan-Combs,Germany,2024-03-24,Mid Market
+6472441,Moody-Taylor,United Kingdom,2025-07-20,Small Business
+7751158,Horton-Taylor,United States,2024-10-11,Enterprise
+5960271,West-Smith,United Kingdom,2025-09-02,Small Business
+3135534,Scott and Sons,United States,2024-05-03,Small Business
+4218542,"Lynch, Henderson and Parsons",United States,2025-05-03,Enterprise
+8053918,Martinez-Allen,Australia,2024-03-09,Small Business
+7361002,"Bryant, Rodriguez and Stein",United States,2025-07-12,Small Business
+3919694,"Smith, Robertson and Allen",Canada,2025-09-06,Unknown
+6049101,Patterson-Mendez,United States,2024-06-22,Unknown
+7812810,"Butler, Beck and Miller",United States,2024-09-05,Small Business
+1006810,Ashley PLC,United States,2024-08-12,Mid Market
+6098175,"Spencer, Myers and Harrison",United States,2025-01-04,Small Business
+5813613,Zavala-King,Australia,2025-09-07,Small Business
+4526280,Kramer-Cooper,United States,2024-03-15,Small Business
+8212326,"Fuller, Ingram and Moss",Canada,2025-09-23,Mid Market
+6406444,Williams PLC,United Kingdom,2024-11-16,Mid Market
+8801207,"Thompson, Maxwell and Marshall",Australia,2024-11-20,Mid Market
+8411939,Welch-Cain,Germany,2025-08-25,Mid Market
+8418210,"Parsons, Ellis and Carter",Australia,2024-04-21,Small Business
+4585314,Blackwell LLC,United States,2024-06-04,Small Business
+9576076,Robertson-Hays,United States,2026-02-25,Small Business
+8938746,King-Mullins,United States,2025-04-28,Small Business
+3846949,Kelly-Norman,Canada,2024-07-29,Small Business
+2422633,"Rivera, Martinez and Richardson",United States,2026-04-01,Enterprise
+5761145,Paul-Kline,United Kingdom,2026-01-22,Small Business
+9647849,Beltran-Crawford,Canada,2024-12-28,Small Business
+6623525,Glass-Stone,United States,2025-03-24,Small Business
+2566777,Acosta Inc,Australia,2025-11-15,Mid Market
+4940441,"Carney, White and Carter",United States,2025-01-31,Mid Market
+6207974,Murphy LLC,United States,2024-05-21,Small Business
+4768844,Morrison-Simmons,Australia,2024-10-27,Small Business
+4340845,Bell-Williams,United Kingdom,2025-08-20,Mid Market
+3472189,Mendez-Graham,Australia,2026-01-07,Small Business
+1409790,Jones Ltd,United Kingdom,2025-07-12,Mid Market
+1775337,Palmer-Brady,United States,2025-01-12,Mid Market
+5107776,Thomas PLC,Germany,2024-05-07,Small Business
+8971465,Johnson-Jones,Germany,2025-11-08,Small Business
+2221854,"Diaz, Reyes and Bradley",Australia,2025-10-28,Unknown
+8640615,Shelton LLC,United States,2025-06-15,Small Business
+7953166,Hines-Berry,Canada,2024-12-16,Small Business
+4262081,Sanders-Banks,United States,2025-04-18,Mid Market
+7442089,Johnson and Sons,United States,2024-12-09,Enterprise
+9294272,"Hughes, Hoffman and Green",Germany,2025-03-25,Unknown
+7705062,"Griffin, Davies and Mitchell",United States,2024-09-21,Mid Market
+5093379,Gonzalez-Taylor,Unknown,2026-02-12,Small Business
+3475836,Thompson-Reeves,United Kingdom,2024-04-29,Small Business
+1093026,"Ponce, Downs and Contreras",United States,2024-05-10,Mid Market
+2788238,Pierce LLC,United Kingdom,2025-05-09,Small Business
+8132769,York-Joseph,Germany,2026-01-24,Small Business
+4671545,"Little, Leon and Hicks",Australia,2026-02-21,Enterprise
+3950888,Conner and Sons,Germany,2024-06-05,Small Business
+9689889,Johnson-Spencer,Australia,2025-06-11,Small Business
+8793853,Lara-Arnold,Australia,2024-12-14,Small Business
+1842524,Jones Group,Germany,2025-06-21,Small Business
+5180853,"Mendoza, Jenkins and Ortiz",United States,2025-10-09,Small Business
+3036059,Martinez LLC,United Kingdom,2025-05-23,Small Business
+8658158,Cole Ltd,United States,2025-07-14,Small Business
+3237058,Anderson-Calderon,Unknown,2025-04-08,Mid Market
+8795419,"Matthews, Saunders and Anderson",Germany,2025-05-05,Mid Market
+9910914,Guerra PLC,United States,2025-03-28,Small Business
+6323376,Martin-Morris,Australia,2024-06-29,Unknown
+8425149,Reed PLC,Germany,2025-04-09,Small Business
+9468772,Singleton-King,United States,2026-01-27,Small Business
+8159521,"Hill, Weber and Mendez",Canada,2025-09-07,Enterprise
+8481188,"Davidson, Vargas and Carpenter",Germany,2024-05-14,Small Business
+3670226,"Weber, Winters and Morgan",United States,2024-07-13,Unknown
+8963715,"Williams, Shields and Miller",Australia,2026-02-18,Small Business
+8550917,"Baker, Clark and Armstrong",United States,2025-07-14,Unknown
+5348512,"Johnson, Small and Gardner",Germany,2025-06-26,Small Business
+5147994,Webb-Ballard,Unknown,2025-07-14,Enterprise
+5652512,Evans-Jones,Germany,2025-08-17,Small Business
+9745959,Gonzales Group,United Kingdom,2024-04-18,Unknown
+9130188,Peterson and Sons,Germany,2025-02-26,Small Business
+5013879,"Flores, Travis and Reed",Germany,2024-10-31,Small Business
+5606980,Hodges PLC,United States,2025-06-01,Unknown
+8379837,Flores Group,Germany,2025-05-13,Small Business
+2299954,Cole-Thomas,United States,2024-06-06,Mid Market
+5793722,Dougherty-Lin,Canada,2024-04-11,Mid Market
+4934149,Estes and Sons,United States,2025-01-21,Small Business
+5558623,Peck-Griffith,United States,2025-11-24,Mid Market
+6634586,Jimenez PLC,United States,2024-07-28,Small Business
+6363836,Koch-Jimenez,Australia,2025-02-28,Enterprise
+2351868,Wagner-Levy,United States,2024-11-05,Small Business
+3321531,"Gomez, Williams and Simpson",Australia,2024-08-17,Small Business
+3530518,"Chambers, Mitchell and Smith",United States,2026-01-17,Unknown
+4879923,Anderson-Baker,United States,2024-05-25,Enterprise
+7426265,Diaz-Morales,United Kingdom,2024-12-12,Small Business
+3563646,"Lee, Tran and Jones",Germany,2025-05-19,Mid Market
+4589533,Duran-Ramirez,United States,2025-03-29,Small Business
+2077581,"Carr, Anderson and Davis",Canada,2025-06-30,Small Business
+7960328,Grant-Diaz,Germany,2024-12-17,Small Business
+7838382,Morrison Group,Canada,2024-06-23,Small Business
+6551268,Williams and Sons,United States,2025-03-26,Small Business
+8816912,Brock-Stone,United States,2025-08-09,Small Business
+7975534,"Barry, Taylor and Velazquez",Germany,2024-06-26,Unknown
+2044645,Long PLC,United States,2024-05-11,Unknown
+4470105,Wheeler-Romero,Germany,2025-09-28,Mid Market
+8048838,"Burns, Hart and Wells",United Kingdom,2025-02-04,Small Business
+7534336,Rivera-Rodriguez,Germany,2024-03-15,Small Business
+1327691,"Parker, Roach and Wiggins",Germany,2025-01-20,Mid Market
+7381734,Carlson LLC,Unknown,2025-04-07,Mid Market
+9002392,"Lane, Griffith and Silva",United States,2025-07-25,Small Business
+1098919,"Fuller, Harvey and Randall",Australia,2024-07-13,Enterprise
+6901533,"Allen, Armstrong and Graves",United Kingdom,2024-06-25,Mid Market
+6009888,Alexander Group,United Kingdom,2024-07-29,Enterprise
+7542890,Vaughn-Jenkins,Canada,2024-06-28,Mid Market
+8030010,"Knapp, Salas and Fitzgerald",Germany,2025-10-25,Mid Market
+4700025,"Taylor, Clark and Nguyen",Unknown,2024-04-20,Small Business
+9191131,Fox-Edwards,Australia,2025-07-30,Enterprise
+4681284,Barr-Peterson,United Kingdom,2024-07-15,Enterprise
+5579094,"Ingram, Le and Schneider",United Kingdom,2024-12-03,Small Business
+8312114,Bishop-Lee,Australia,2025-08-23,Small Business
+9147720,Grant-Walker,United States,2024-10-09,Small Business
+1486955,Bush-Vaughn,United States,2024-10-20,Mid Market
+7523941,Castillo-Castro,United States,2025-03-17,Unknown
+6639317,"Hill, Martinez and Rhodes",United States,2026-02-26,Small Business
+7783308,Cardenas-Blevins,United States,2024-12-22,Small Business
+3768991,Roberts LLC,United States,2025-11-17,Small Business
+8841505,Reed Group,United States,2025-09-08,Unknown
+3141239,Burgess-Lewis,United States,2025-07-25,Mid Market
+9961107,"Nelson, Hoffman and Nelson",Unknown,2025-06-12,Mid Market
+1452421,"Yang, Allen and Williams",United Kingdom,2024-05-26,Small Business
+7610562,"Perez, Hall and Garcia",United States,2026-02-04,Small Business
+1454696,"Kennedy, Maldonado and Taylor",Australia,2024-11-14,Small Business
+2408404,Russell Group,United States,2025-04-05,Small Business
+8190929,"Gonzalez, Maynard and Morris",Germany,2025-08-03,Enterprise
+3276659,Velez Inc,Germany,2025-07-17,Mid Market
+8746014,"Hall, Rodgers and Jefferson",United States,2025-07-22,Unknown
+4048907,Butler and Sons,United Kingdom,2024-03-31,Unknown
+1843636,Osborn Group,Germany,2026-02-26,Small Business
+5364698,Lopez-Curry,Germany,2025-11-05,Mid Market
+7360307,Mcdowell-Smith,United Kingdom,2026-09-01,Enterprise
+6492066,"Rodriguez, Bird and Mitchell",Canada,2025-05-18,Mid Market
+4551070,"Warren, Small and Anderson",United States,2025-07-14,Small Business
+8628588,Nelson-Lamb,Unknown,2025-03-29,Small Business
+6483562,Simon Ltd,United States,2024-11-14,Small Business
+6662319,"Lopez, Doyle and Gibbs",Germany,2024-09-18,Unknown
+7360682,"Todd, Thompson and Chase",Canada,2025-05-18,Mid Market
+5668371,Wilcox-Robertson,Canada,2026-01-28,Small Business
+8072684,Caldwell-Lopez,United Kingdom,2024-09-05,Mid Market
+5232413,Morris-Wright,United States,2024-06-20,Mid Market
+2374158,Young-Molina,United States,2024-09-21,Small Business
+8890439,Aguilar-Berry,United States,2024-11-14,Small Business
+1325197,"Ward, Young and Contreras",United States,2024-09-22,Mid Market
+1873851,Moore-Parks,Australia,2025-02-27,Small Business
+6871360,"Carrillo, Vaughn and Fowler",United States,2026-02-17,Mid Market
